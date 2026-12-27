@@ -16,5 +16,5 @@ do
         RECORD_NAME="$DOMAIN_NAME" # daws86s.fun
     fi
 
-    
+    echo "$instance: $IP"
 done
